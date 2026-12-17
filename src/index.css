@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Great+Vibes&family=Inter:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* White & Lavender Color Palette */
+  --color-brand-plum: #7e5fae;
+  --color-brand-lavender: #c9b6e4;
+  --color-brand-rose: #ece4f7;
+  --color-brand-blush: #fdfcff;
+
+  --font-serif: "Cormorant Garamond", serif;
+  --font-display: "Great Vibes", cursive;
+  --font-names: "Cinzel Decorative", serif;
+  --font-century: "Century", "Century Schoolbook", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-playfair: "Playfair Display", serif;
+}
+
+:root {
+  background-color: var(--color-brand-blush);
+  color: #292524;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  min-height: 100vh;
+  min-height: 100dvh;
+  width: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* Gentle breeze on the calla lily accents */
+@keyframes lily-sway {
+  0%, 100% { transform: rotate(-1.2deg); }
+  50% { transform: rotate(1.4deg); }
+}
+.lily-sway {
+  transform-origin: 50% 100%;
+  animation: lily-sway 7s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .lily-sway { animation: none; }
+}
+
+.writing-mode-vertical {
+  writing-mode: vertical-rl;
+}
+
+/* Custom smooth scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-brand-blush);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-lavender);
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-plum);
+}

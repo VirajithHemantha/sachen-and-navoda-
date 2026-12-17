@@ -1,0 +1,11 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Unused personal photo. Remove this line to publish it (the repository is public).
+WhatsApp Image 2026-07-09 hhat 21.34.28.jpeg
