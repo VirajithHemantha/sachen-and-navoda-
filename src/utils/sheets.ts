@@ -1,8 +1,9 @@
-// Until this is set, the RSVP and wishes forms show an error instead of losing responses.
-// To connect the Google Sheet, paste the Apps Script Web App URL here
+// If this is empty, the RSVP and wishes forms show an error instead of losing responses.
+// To use another Google Sheet, paste the Apps Script Web App URL here
 // (Deploy > Manage deployments > Web app URL), or set VITE_GOOGLE_APPS_SCRIPT_URL
 // in .env / Vercel environment variables. See google-apps-script/SETUP.md.
-const FALLBACK_SCRIPT_URL = '';
+const FALLBACK_SCRIPT_URL =
+  'https://script.google.com/macros/s/AKfycbyExC3LgUnUDanADMCWuwBvx2a2-iMMTbGVlA3LT__U3EobzyjEGozvxjqQ9K5G69XXzg/exec';
 
 export const GOOGLE_SCRIPT_URL: string =
   import.meta.env.VITE_GOOGLE_APPS_SCRIPT_URL || FALLBACK_SCRIPT_URL;
