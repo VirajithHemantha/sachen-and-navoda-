@@ -14,6 +14,7 @@ import { DeferredMount } from './DeferredMount';
 import { BottomCornerLily } from './LilyAccent';
 import { FloralCorner, BG } from './FloralBackdrop';
 import { QuoteInterlude } from './QuoteInterlude';
+import { Gallery } from './Gallery';
 import { WEDDING } from '../config/wedding';
 
 interface InvitationContentProps {
@@ -81,6 +82,12 @@ export function InvitationContent({
           <div className="relative z-10">
             <CoupleDetails />
           </div>
+        </div>
+      </DeferredMount>
+
+      <DeferredMount active={active} delay={150} minHeight="40vh">
+        <div className="bg-white relative overflow-hidden">
+          <Gallery />
         </div>
       </DeferredMount>
 
